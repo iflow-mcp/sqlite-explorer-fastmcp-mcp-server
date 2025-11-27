@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "iflow-mcp_sqlite-explorer-fastmcp-mcp-server"
+version = "1.0.0"
+description = "An MCP server that provides safe, read-only access to SQLite databases through Model Context Protocol (MCP). This server is built with the FastMCP framework."
+readme = "README.md"
+requires-python = ">=3.6"
+dependencies = [
+    "fastmcp==0.4.1"
+]
+
+[project.scripts]
+sqlite-explorer-mcp = "sqlite_explorer:main"
+
+[tool.setuptools]
+py-modules = ["sqlite_explorer"]

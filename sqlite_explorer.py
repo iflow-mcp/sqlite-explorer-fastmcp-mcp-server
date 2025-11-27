@@ -162,3 +162,10 @@ def describe_table(table_name: str) -> List[Dict[str, str]]:
             
         except sqlite3.Error as e:
             raise ValueError(f"SQLite error: {str(e)}")
+
+def main():
+    """Main entry point for the MCP server."""
+    mcp.run()
+
+if __name__ == "__main__":
+    main()
